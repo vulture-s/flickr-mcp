@@ -23,5 +23,4 @@ Ratchet: `TIMEOUT_BASELINE` lists the two token fetches in `authorize.py` that
 still have no timeout. It may only shrink — the test fails if one is fixed but
 left in the list.
 
-Note: `hevin-ai-os/apps/toolbox/flickr-mcp` carries a copy of `server.py`;
-fixes here need to be mirrored there.
+Note: if you vendor a copy of `server.py` elsewhere, mirror fixes there too.
